@@ -1,0 +1,26 @@
+{
+  "name": "nastroje-osvc",
+  "displayName": "Nástroje OSVČ",
+  "version": "1.0.0",
+  "description": "Poradím českým OSVČ s výběrem fakturace, daní, banky, automatizace a AI. Vycházím ze srovnání na nastrojeosvc.cz, uvádím ceny v korunách a vždy odkážu na konkrétní článek. Nejsem daňový poradce.",
+  "author": {
+    "name": "David Příbaň",
+    "email": "info@nastrojeosvc.cz",
+    "url": "https://www.nastrojeosvc.cz"
+  },
+  "homepage": "https://www.nastrojeosvc.cz",
+  "license": "LicenseRef-NastrojeOSVC",
+  "keywords": [
+    "osvc",
+    "faktury",
+    "dane",
+    "cesko",
+    "czech",
+    "invoicing",
+    "freelancers"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.nastrojeosvc.cz",
+  "supportUrl": "https://www.nastrojeosvc.cz/o-webu",
+  "privacyPolicyUrl": "https://www.nastrojeosvc.cz/zasady-ochrany-osobnich-udaju"
+}

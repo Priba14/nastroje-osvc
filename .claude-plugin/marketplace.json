@@ -1,0 +1,17 @@
+{
+  "name": "nastroje-osvc",
+  "owner": {
+    "name": "David Příbaň",
+    "email": "info@nastrojeosvc.cz"
+  },
+  "metadata": {
+    "description": "Plugin Nástroje OSVČ — srovnání a návody pro české živnostníky."
+  },
+  "plugins": [
+    {
+      "name": "nastroje-osvc",
+      "source": "./",
+      "description": "Poradím českým OSVČ s výběrem fakturace, daní, banky, automatizace a AI podle srovnání na nastrojeosvc.cz."
+    }
+  ]
+}
