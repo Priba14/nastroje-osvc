@@ -22,11 +22,9 @@ Funguje v chatu na claude.ai, v Cowork i v Claude Code.
 Zatímco čekáte na zařazení do adresáře, nebo pokud používáte jen Claude Code, můžete si přidat tento repozitář jako vlastní marketplace a nainstalovat plugin příkazy:
 
 ```text
-/plugin marketplace add VLASTNI_UCET/nastroje-osvc
+/plugin marketplace add Priba14/nastroje-osvc
 /plugin install nastroje-osvc@nastroje-osvc
 ```
-
-Nahraďte `VLASTNI_UCET` vlastníkem veřejného GitHub repozitáře.
 
 ## Data
 
