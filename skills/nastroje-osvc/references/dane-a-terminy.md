@@ -104,7 +104,7 @@ Na portálu MOJE daně, v aplikaci EPO a na stránkách Finanční správy. Pře
 
 ### Shrnutí
 
-EET 2.0 od 1. 1. 2027 se netýká každé OSVČ, ale každé, která bere hotovost nebo platby kartou a QR kódem na místě. Kdo dostává peníze jen převodem za faktury, nemusí dělat nic. Ostatní by si měli ještě v prosinci aktivovat DIS+, založit evidenční jednotku a stáhnout certifikát.
+EET 2.0 od 1. 1. 2027 se netýká každé OSVČ, ale každé, která bere hotovost nebo platby kartou a QR kódem na místě. Kdo dostává peníze jen převodem za faktury, nemusí dělat nic. Ostatní by si měli ještě v prosinci aktivovat DIS+, založit evidenční jednotku a získat certifikát.
 
 *Obsah článku:* Týká se vás EET 2.0? | Co se posílá a co je jinak | Co zařídit v prosinci | MOJE eet, nebo fakturace | Paušalisté: EET OFF | Sleva na dani 5 000 Kč | Kontrola přes Make | Časté otázky | Závěr
 
@@ -140,7 +140,7 @@ Pro rok 2027 do 11. ledna 2027. Pozdní oznámení je neúčinné a pro daný ro
 
 ### Závěr článku
 
-EET 2.0 se netýká každé OSVČ, ale každé, která bere hotovost nebo platby kartou a QR kódem na místě. Kdo dostává peníze jen převodem za faktury, nemusí dělat nic. Ostatním doporučuji ještě v prosinci aktivovat DIS+, založit evidenční jednotku a stáhnout certifikát, aby leden nebyl hektický. Paušalisté v prvním pásmu s příjmy do milionu si mají do 11. ledna spočítat, jestli jim za klid stojí 16 800 Kč ročně. Pokud kontaktní platby dokládáte fakturou, evidujte rovnou ve fakturační aplikaci; konkrétní termín spuštění zatím uvádí Vyfakturuj , Fakturoid i iDoklad funkci chystají. Další články o daních najdete v kategorii Daně . Zdroje (ověřeno 19. 11. 2026) Zákon č. 180/2026 Sb., o evidenci tržeb (úplné znění, PDF) EET 2.0 – Kdo musí evidovat tržby EET 2.0 – Co je režim EET OFF EET 2.0 – Jak a kdy se přihlásit k režimu EET OFF EET 2.0 – Jak začít evidovat EET 2.0 – Praktické informace EET 2.0 – Webová aplikace MOJE eet EET 2.0 – Evidence tržeb v praxi Finanční správa – EET 2.0: Podnikatelé se již mohou přihlásit (2. 11. 2026) Vyfakturuj – EET 2.0 Fakturoid – EET ve Fakturoidu iDoklad – EET 2.0 Make – Aplikace Fakturoid
+EET 2.0 se netýká každé OSVČ, ale každé, která bere hotovost nebo platby kartou a QR kódem na místě. Kdo dostává peníze jen převodem za faktury, nemusí dělat nic. Ostatním doporučuji ještě v prosinci aktivovat DIS+, založit evidenční jednotku a získat certifikát, aby leden nebyl hektický. Paušalisté v prvním pásmu s příjmy do milionu si mají do 11. ledna spočítat, jestli jim za klid stojí 16 800 Kč ročně. Pokud kontaktní platby dokládáte fakturou, evidujte rovnou ve fakturační aplikaci; konkrétní termín spuštění zatím uvádí Vyfakturuj , Fakturoid i iDoklad funkci chystají. Další články o daních najdete v kategorii Daně . Zdroje (ověřeno 19. 11. 2026) Zákon č. 180/2026 Sb., o evidenci tržeb (úplné znění, PDF) EET 2.0 – Kdo musí evidovat tržby EET 2.0 – Co je režim EET OFF EET 2.0 – Jak a kdy se přihlásit k režimu EET OFF EET 2.0 – Jak začít evidovat EET 2.0 – Praktické informace EET 2.0 – Webová aplikace MOJE eet EET 2.0 – Evidence tržeb v praxi Finanční správa – EET 2.0: Podnikatelé se již mohou přihlásit (2. 11. 2026) Vyfakturuj – EET 2.0 Fakturoid – EET ve Fakturoidu iDoklad – EET 2.0 Make – Aplikace Fakturoid
 
 ### Časté otázky z článku
 

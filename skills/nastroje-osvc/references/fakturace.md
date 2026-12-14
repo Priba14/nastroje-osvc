@@ -30,13 +30,13 @@ Fakturace z mobilu už není ořezaná verze: Fakturoid nabízí v telefonu skor
 
 ### Závěr článku
 
-Fakturace z mobilu už dávno není ořezaná verze. Fakturoid nabízí v telefonu skoro celý web, iDoklad přidává načítání přijatých faktur z QR kódu a bankovní notifikace, Vyfakturuj focení účtenek s načtením QR kódu a nastavitelné push notifikace. Fakturace v Air Bank stačí na jednoduché faktury přímo z bankovní aplikace. Kterou službu zvolit podle cen a tarifů, řeším ve srovnání Fakturoid vs iDoklad vs Vyfakturuj . Další návody najdete v kategorii Faktury . Zdroje (ověřeno 22. 10. 2026) Fakturoid – Mobilní aplikace (nápověda) Fakturoid – Ceník Fakturoid v App Store Fakturoid na Google Play iDoklad – Mobilní aplikace iDoklad – Ceník tarifů iDoklad – Přijaté faktury v mobilu přes QR kód iDoklad – Bankovní notifikace v mobilu iDoklad v App Store Vyfakturuj – Instalace a nastavení aplikace Vyfakturuj – Vystavení faktury v aplikaci Vyfakturuj – Náklady a účtenky Vyfakturuj – Notifikace Vyfakturuj v App Store Air Bank – Jednoduchá fakturace
+Fakturace z mobilu už dávno není ořezaná verze. Fakturoid nabízí v telefonu skoro celý web, iDoklad přidává načítání přijatých faktur z QR kódu a bankovní notifikace, Vyfakturuj focení účtenek s načtením QR kódu a nastavitelné push notifikace. Fakturace v Air Bank stačí na jednoduché faktury přímo z bankovní aplikace. Kterou službu zvolit podle cen a tarifů, řeším ve srovnání Fakturoid vs iDoklad vs Vyfakturuj . Další návody najdete v kategorii Faktury . Zdroje (ověřeno 22. 10. 2026) Fakturoid – Mobilní aplikace (nápověda) Fakturoid – Ceník Fakturoid v App Store Fakturoid na Google Play iDoklad – Mobilní aplikace iDoklad – Ceník tarifů iDoklad – Přijaté faktury v mobilu přes QR kód iDoklad – Bankovní notifikace v mobilu iDoklad v App Store Vyfakturuj – Nastavení aplikace Vyfakturuj – Vystavení faktury v aplikaci Vyfakturuj – Náklady a účtenky Vyfakturuj – Notifikace Vyfakturuj v App Store Air Bank – Jednoduchá fakturace
 
 ### Časté otázky z článku
 
 **Je mobilní aplikace na fakturaci zdarma?**
 
-Stažení je zdarma u Fakturoidu, iDokladu i Vyfakturuj a podle výrobců aplikace funguje i v bezplatných tarifech. Omezení tarifu (počet odběratelů, párování plateb, náklady) ale platí stejně jako na webu.
+Mobilní aplikace je zdarma u Fakturoidu, iDokladu i Vyfakturuj a podle výrobců funguje i v bezplatných tarifech. Omezení tarifu (počet odběratelů, párování plateb, náklady) ale platí stejně jako na webu.
 
 **Můžu fakturovat z mobilu bez internetu?**
 
@@ -428,7 +428,7 @@ Ano. Fakturoid Na lehko stojí 199 Kč měsíčně, nebo 182 Kč při roční pl
 
 **Můžu z Fakturoidu data přenést do jiné služby?**
 
-Ano. Vyfakturuj uvádí přímý import z Fakturoidu, ostatní systémy umožňují export dat například v CSV, XML, PDF nebo ISDOC. Před přechodem si vždy stáhněte zálohu všech dokladů. Podrobnosti k exportům najdete i v hlavním srovnání pěti nástrojů.
+Ano. Vyfakturuj uvádí přímý import z Fakturoidu, ostatní systémy umožňují export dat například v CSV, XML, PDF nebo ISDOC. Před přechodem si vždy uložte zálohu všech dokladů. Podrobnosti k exportům najdete i v hlavním srovnání pěti nástrojů.
 
 **Je Doklad.ai opravdu zdarma bez limitu?**
 
@@ -542,7 +542,7 @@ Fakturoid v tarifu Na maximum, iDoklad od tarifu Oblíbený a Vyfakturuj od tari
 
 **Můžu později přejít k jiné službě?**
 
-Ano. Vyfakturuj uvádí přímý import z Fakturoidu i iDokladu, ostatní systémy umožňují export dat (např. CSV, XML). FakturaGo i Doklad.ai umí hromadný export vydaných faktur v PDF, ISDOC, XML pro Pohodu i CSV, Doklad.ai navíc i Money S3. Před přechodem si ale vždy stáhněte zálohu všech dokladů.
+Ano. Vyfakturuj uvádí přímý import z Fakturoidu i iDokladu, ostatní systémy umožňují export dat (např. CSV, XML). FakturaGo i Doklad.ai umí hromadný export vydaných faktur v PDF, ISDOC, XML pro Pohodu i CSV, Doklad.ai navíc i Money S3. Před přechodem si ale vždy uložte zálohu všech dokladů.
 
 **Mají fakturační programy AI?**
 

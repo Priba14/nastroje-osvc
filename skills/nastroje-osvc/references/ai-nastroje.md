@@ -142,7 +142,7 @@ Do spotřebitelského chatu nepatří citlivé osobní údaje, hesla ani čísla
 
 ### Shrnutí
 
-Lokální AI (Ollama a LM Studio) je zdarma a po stažení modelu funguje offline, takže údaje klientů neodcházejí do cloudu. V mém testu z 1. 12. 2026 malé modely Gemma 4 spolehlivě vytahovaly údaje z dokladů, ale česky psaly s chybami a u daňových pravidel vynechávaly podstatné detaily. Hodí se jako pomocník na třídění a přípravu podkladů, ne jako náhrada za fakturaci nebo účetní.
+Lokální AI (Ollama a LM Studio) je zdarma a po uložení modelu do počítače funguje offline, takže údaje klientů neodcházejí do cloudu. V mém testu z 1. 12. 2026 malé modely Gemma 4 spolehlivě vytahovaly údaje z dokladů, ale česky psaly s chybami a u daňových pravidel vynechávaly podstatné detaily. Hodí se jako pomocník na třídění a přípravu podkladů, ne jako náhrada za fakturaci nebo účetní.
 
 *Obsah článku:* Co je lokální AI a GDPR | Ollama | LM Studio | Můj test: Gemma 4 | Na co se hodí a na co ne | Jak začít | Fakturace a automatizace | Časté otázky | Závěr
 
@@ -157,7 +157,7 @@ Lokální AI (Ollama a LM Studio) je zdarma a po stažení modelu funguje offlin
 
 ### Závěr článku
 
-Lokální AI je pro OSVČ zajímavá tam, kde pracujete s údaji klientů a nechcete je posílat do cloudu. Ollama i LM Studio jsou zdarma a po stažení modelu fungují offline; jen u nich vědomě vypněte nebo nepoužívejte cloudové modely. Můj test ukázal, že malé modely Gemma 4 spolehlivě vytahují údaje z dokladů, ale česky píšou s chybami a u daňových pravidel vynechávají podstatné detaily. Doporučuji je jako šikovného pomocníka na třídění a přípravu podkladů, ne jako náhradu za fakturaci nebo účetní. Další návody najdete v kategorii AI v praxi a širší přehled v článku Nejlepší AI nástroje pro OSVČ . Zdroje (ověřeno 1. 12. 2026) Ollama – Download Ollama – Pricing (vč. umístění cloudových modelů) Ollama – Local FAQ (soukromí, vypnutí cloudu) Ollama – Cloud FAQ Ollama – Windows (systémové požadavky) Ollama – macOS (systémové požadavky) Ollama – Gemma 4 Ollama – GitHub (licence MIT) LM Studio – System Requirements LM Studio – Offline Operation LM Studio – App Terms of Service (23. 8. 2026) LM Studio – Pricing Nařízení (EU) 2016/679 (GDPR), EUR-Lex Zákon č. 235/2004 Sb., o dani z přidané hodnoty, § 6 cestina.ai – Jak dobře píšou jazykové modely česky (v1.5)
+Lokální AI je pro OSVČ zajímavá tam, kde pracujete s údaji klientů a nechcete je posílat do cloudu. Ollama i LM Studio jsou zdarma a po uložení modelu do počítače fungují offline; jen u nich vědomě vypněte nebo nepoužívejte cloudové modely. Můj test ukázal, že malé modely Gemma 4 spolehlivě vytahují údaje z dokladů, ale česky píšou s chybami a u daňových pravidel vynechávají podstatné detaily. Doporučuji je jako šikovného pomocníka na třídění a přípravu podkladů, ne jako náhradu za fakturaci nebo účetní. Další návody najdete v kategorii AI v praxi a širší přehled v článku Nejlepší AI nástroje pro OSVČ . Zdroje (ověřeno 1. 12. 2026) Ollama – web Ollama – Pricing (vč. umístění cloudových modelů) Ollama – Local FAQ (soukromí, vypnutí cloudu) Ollama – Cloud FAQ Ollama – Windows (systémové požadavky) Ollama – macOS (systémové požadavky) Ollama – Gemma 4 Ollama – GitHub (licence MIT) LM Studio – System Requirements LM Studio – Offline Operation LM Studio – App Terms of Service (23. 8. 2026) LM Studio – Pricing Nařízení (EU) 2016/679 (GDPR), EUR-Lex Zákon č. 235/2004 Sb., o dani z přidané hodnoty, § 6 cestina.ai – Jak dobře píšou jazykové modely česky (v1.5)
 
 ### Časté otázky z článku
 

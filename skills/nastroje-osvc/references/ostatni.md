@@ -132,7 +132,7 @@ Datovou schránku má od roku 2023 každý živnostník a lhůty v ní běží i
 
 **Datovka jako doporučený dopis pro klienty**
 
-Datovou schránkou můžete psát i firmám a jiným podnikatelům, typicky když potřebujete prokázat, že klient fakturu nebo předžalobní výzvu dostal. Taková poštovní datová zpráva stojí 10 Kč s DPH do 20 MB a 30 Kč nad 20 MB. Platíte z kreditu, nebo na smlouvu, která je jen pro schránky s IČO a má minimální fakturaci 60 Kč s DPH v měsíci, kdy něco odešlete. Příjem je zdarma a podnikající fyzické osoby si ho nemohou vypnout. Fakturační služby jako iDoklad , Fakturoid nebo Vyfakturuj posílají faktury e-mailem; přímé odeslání do datové schránky jsem v jejich nápovědách nenašel. Postup je tedy ruční: fakturu stáhnete v PDF a odešlete ji z datovka.gov.cz. Hodí se to hlavně pro neplatiče, jak je upomínat, popisuji v článku Upomínky faktur pro OSVČ .
+Datovou schránkou můžete psát i firmám a jiným podnikatelům, typicky když potřebujete prokázat, že klient fakturu nebo předžalobní výzvu dostal. Taková poštovní datová zpráva stojí 10 Kč s DPH do 20 MB a 30 Kč nad 20 MB. Platíte z kreditu, nebo na smlouvu, která je jen pro schránky s IČO a má minimální fakturaci 60 Kč s DPH v měsíci, kdy něco odešlete. Příjem je zdarma a podnikající fyzické osoby si ho nemohou vypnout. Fakturační služby jako iDoklad , Fakturoid nebo Vyfakturuj posílají faktury e-mailem; přímé odeslání do datové schránky jsem v jejich nápovědách nenašel. Postup je tedy ruční: fakturu uložíte v PDF a odešlete ji z datovka.gov.cz. Hodí se to hlavně pro neplatiče, jak je upomínat, popisuji v článku Upomínky faktur pro OSVČ .
 
 ### Tabulky a čísla z článku
 

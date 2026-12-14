@@ -6,7 +6,7 @@ A Czech guide for sole traders: invoicing tools, taxes, business bank accounts, 
 
 ## Co plugin dělá
 
-Po instalaci Claude použije skill **nastroje-osvc**, když se ptáte na nástroje nebo termíny pro české OSVČ. Znalosti jsou statické soubory ve složce `skills/nastroje-osvc/references/` (snímek webu z 7. 12. 2026). Plugin neobsahuje server, účet ani konektor.
+Po přidání pluginu Claude použije skill **nastroje-osvc**, když se ptáte na nástroje nebo termíny pro české OSVČ. Znalosti jsou statické soubory ve složce `skills/nastroje-osvc/references/` (snímek webu z 7. 12. 2026). Plugin neobsahuje server, účet ani konektor.
 
 ## Partnerské (affiliate) odkazy
 
@@ -18,7 +18,7 @@ Kde se odkazy objevují: v odpovědích Claude, když doporučuje konkrétní n�
 
 ## Jak ho použít
 
-Nainstalujte plugin z [adresáře Claude](https://claude.ai/directory) (účty Pro, Max, Ultra, Team nebo Enterprise) a zeptejte se například:
+Přidejte si plugin z [adresáře Claude](https://claude.ai/directory) (účty Pro, Max, Ultra, Team nebo Enterprise) a zeptejte se například:
 
 1. Jaký fakturační program se mi hodí jako začínající OSVČ?
 2. Kolik je paušální daň na rok 2027 a do kdy se přihlásit?
@@ -27,22 +27,15 @@ Nainstalujte plugin z [adresáře Claude](https://claude.ai/directory) (účty P
 
 Funguje v chatu na claude.ai, v Cowork i v Claude Code.
 
-Zatímco čekáte na zařazení do adresáře, nebo pokud používáte jen Claude Code, můžete si přidat tento repozitář jako vlastní marketplace a nainstalovat plugin příkazy:
-
-```text
-/plugin marketplace add Priba14/nastroje-osvc
-/plugin install nastroje-osvc@nastroje-osvc
-```
-
 ## Data
 
-Plugin **neodesílá žádná data** na servery Nástroje OSVČ ani na jiné služby. Nesbírá účty, neukládá konverzace a nemá vzdálený MCP server. Znalosti jsou jen soubory uvnitř pluginu. Pokud Claude pro ověření otevře aktuální článek na nastrojeosvc.cz, jde o běžné prohlížení webu v rámci konverzace, ne o odesílání dat tímto pluginem.
+Plugin **neodesílá žádná data** na servery Nástroje OSVČ ani na jiné služby. Nesbírá účty, neukládá konverzace a nemá vlastní server. Znalosti jsou jen soubory uvnitř pluginu. Pokud Claude pro ověření otevře aktuální článek na nastrojeosvc.cz, jde o běžné prohlížení webu v rámci konverzace, ne o odesílání dat tímto pluginem.
 
 Zásady ochrany osobních údajů webu: https://www.nastrojeosvc.cz/zasady-ochrany-osobnich-udaju
 
 ## Údržba znalostí
 
-Ceny a termíny ve složce `references/` je potřeba aktualizovat, když se změní na webu. Po úpravě zvýšte `version` v `.claude-plugin/plugin.json` a změny pushněte na sledovanou větev.
+Ceny a termíny ve znalostech pluginu aktualizuje provozovatel, když se změní na webu, a vydá novou verzi pluginu.
 
 ## Podpora
 
