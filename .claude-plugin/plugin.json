@@ -1,8 +1,8 @@
 {
   "name": "nastroje-osvc",
   "displayName": "Nástroje OSVČ",
-  "version": "1.0.0",
-  "description": "Poradím českým OSVČ s výběrem fakturace, daní, banky, automatizace a AI. Vycházím ze srovnání na nastrojeosvc.cz, uvádím ceny v korunách a vždy odkážu na konkrétní článek. Nejsem daňový poradce.",
+  "version": "1.0.1",
+  "description": "Poradím českým OSVČ s výběrem fakturace, daní, banky, automatizace a AI. Vycházím ze srovnání na nastrojeosvc.cz, uvádím ceny v korunách a vždy odkážu na konkrétní článek. Nejsem daňový poradce. Odpovědi obsahují partnerské (affiliate) odkazy na některé nástroje: web může dostat provizi, cena pro vás se nemění.",
   "author": {
     "name": "David Příbaň",
     "email": "info@nastrojeosvc.cz",

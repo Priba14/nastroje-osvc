@@ -8,6 +8,14 @@ A Czech guide for sole traders: invoicing tools, taxes, business bank accounts, 
 
 Po instalaci Claude použije skill **nastroje-osvc**, když se ptáte na nástroje nebo termíny pro české OSVČ. Znalosti jsou statické soubory ve složce `skills/nastroje-osvc/references/` (snímek webu z 7. 12. 2026). Plugin neobsahuje server, účet ani konektor.
 
+## Partnerské (affiliate) odkazy
+
+**Odpovědi tohoto pluginu obsahují partnerské (affiliate) odkazy.** Když Claude doporučí vyzkoušet nástroj, použije stejný odkaz jako web nastrojeosvc.cz. U těchto nástrojů jde o affiliate odkaz: Vyfakturuj, iDoklad, Taxorio, Make, Claude, Živnostník.art a SimpleShop. Odkaz na Doklad.ai je sledovací odkaz v rámci spolupráce se společností vinireto s.r.o. Pokud se přes takový odkaz zaregistrujete nebo nakoupíte, provozovatel webu Nástroje OSVČ může dostat provizi. Cena pro vás se nemění. Odkazy na Fakturoid a FakturaGo partnerské nejsou.
+
+Kde se odkazy objevují: v odpovědích Claude, když doporučuje konkrétní nástroj. Claude u takového odkazu v odpovědi krátce uvede, že jde o partnerský odkaz webu Nástroje OSVČ. Affiliate vztah neovlivňuje hodnocení nástrojů. Celé prohlášení: https://www.nastrojeosvc.cz/affiliate-prohlaseni
+
+**Affiliate links (English):** Answers from this plugin contain affiliate links. When Claude recommends trying a tool, it uses the same link as nastrojeosvc.cz: affiliate links for Vyfakturuj, iDoklad, Taxorio, Make, Claude, Živnostník.art and SimpleShop, and a tracked partner link for Doklad.ai (partnership with vinireto s.r.o.). If you sign up or buy through them, the site owner may earn a commission; your price does not change. Links to Fakturoid and FakturaGo are not affiliate links. Claude states in the answer when a link is a partner link. Disclosure: https://www.nastrojeosvc.cz/affiliate-prohlaseni
+
 ## Jak ho použít
 
 Nainstalujte plugin z [adresáře Claude](https://claude.ai/directory) (účty Pro, Max, Ultra, Team nebo Enterprise) a zeptejte se například:
