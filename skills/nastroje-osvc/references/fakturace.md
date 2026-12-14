@@ -432,15 +432,15 @@ Ano. Vyfakturuj uvádí přímý import z Fakturoidu, ostatní systémy umožňu
 
 **Je Doklad.ai opravdu zdarma bez limitu?**
 
-K 30. 11. 2026 ano: všechny funkce včetně AI jsou zdarma, bez limitu faktur i zákazníků a bez platební karty. Případnou změnu ceny oznamují podle obchodních podmínek nejméně 30 dní předem, proto je dobré ceník občas zkontrolovat. Zařazení do srovnání vzniklo ve spolupráci se společností vinireto s.r.o., hodnocení vychází z vlastního testu.
+K 30. 11. 2026 ano: všechny funkce včetně AI jsou zdarma, bez limitu faktur i zákazníků a bez platební karty. Případnou změnu ceny oznamují podle obchodních podmínek nejméně 30 dní předem, proto je dobré ceník občas zkontrolovat.
 
 ### Odkazy na nástroje v tomto článku
 
-- Doklad.ai: https://doklad.ai/?utm_source=nastrojeosvc&utm_medium=review&utm_campaign=srovnani2026 (sledovací odkaz v rámci spolupráce)
 - Vyfakturuj: https://www.vyfakturuj.cz/?utm=oblsz6r7 (affiliate)
 - FakturaGo: https://www.fakturago.cz (bez affiliate programu)
 - iDoklad: https://www.idoklad.cz/?a_box=hgxwj3cc (affiliate)
 - Fakturoid: https://www.fakturoid.cz (bez affiliate programu)
+- Doklad.ai: https://doklad.ai (běžný odkaz bez provize)
 
 ---
 
@@ -461,7 +461,7 @@ Neexistuje jeden nejlepší fakturační program, záleží na vaší situaci. D
 
 **Který fakturační program vybrat?**
 
-Nemáte čas číst celé srovnání? Tady je moje doporučení podle situace. Podrobnosti, ceny a limity najdete níže. Chcete co nejvíc funkcí zdarma Doklad.ai Zálohy, dobropisy, opakované faktury, upomínky, cizí měny i AI asistent, vše za 0 Kč. Zařazeno ve spolupráci s vinireto s.r.o. Vyzkoušet Doklad.ai Chcete jednoduše a levně fakturovat FakturaGo Fakturu vystavíte za pár vteřin a Pro za 99 Kč umí párování plateb z bankovních avíz, bez přístupu do banky. Vyzkoušet FakturaGo Začínáte podnikat Vyfakturuj Sleva 80 % na první roční předplatné při IČO do 24 měsíců – tarif Mini s párováním plateb vyjde první rok na 42 Kč/měs. Vyzkoušet Vyfakturuj Plátce DPH / účetní v Money iDoklad 60 dní zdarma bez karty. Tarif Oblíbený má DPH přiznání, kontrolní hlášení, banku i upomínky v jednom; napojení na Money a Pohodu. Vyzkoušet iDoklad Paušalista Fakturoid Už tarif Na lehko hlídá pásmo paušální daně, průběžně počítá odvody a připraví přiznání k dani z příjmů. Bez affiliate odkazu. Vyzkoušet Fakturoid Ceny jsou uvedeny včetně DPH. Ověřeno 30. 11. 2026 (FakturaGo a Doklad.ai i v ostrém účtu). Odkazy na iDoklad a Vyfakturuj jsou affiliate, odkaz na Doklad.ai je sledovací v rámci spolupráce, Fakturoid a FakturaGo affiliate program nemají.
+Nemáte čas číst celé srovnání? Tady je moje doporučení podle situace. Podrobnosti, ceny a limity najdete níže. Chcete jednoduše a levně fakturovat FakturaGo Fakturu vystavíte za pár vteřin a Pro za 99 Kč umí párování plateb z bankovních avíz, bez přístupu do banky. Vyzkoušet FakturaGo Začínáte podnikat Vyfakturuj Sleva 80 % na první roční předplatné při IČO do 24 měsíců – tarif Mini s párováním plateb vyjde první rok na 42 Kč/měs. Vyzkoušet Vyfakturuj Plátce DPH / účetní v Money iDoklad 60 dní zdarma bez karty. Tarif Oblíbený má DPH přiznání, kontrolní hlášení, banku i upomínky v jednom; napojení na Money a Pohodu. Vyzkoušet iDoklad Paušalista Fakturoid Už tarif Na lehko hlídá pásmo paušální daně, průběžně počítá odvody a připraví přiznání k dani z příjmů. Bez affiliate odkazu. Vyzkoušet Fakturoid Chcete co nejvíc funkcí zdarma Doklad.ai Zálohy, dobropisy, opakované faktury, upomínky, cizí měny i AI asistent, vše za 0 Kč. Vyzkoušet Doklad.ai Ceny jsou uvedeny včetně DPH. Ověřeno 30. 11. 2026 (FakturaGo a Doklad.ai i v ostrém účtu). Odkazy na iDoklad a Vyfakturuj jsou affiliate, odkazy na Doklad.ai, Fakturoid a FakturaGo jsou běžné bez provize.
 
 **Rychlé srovnání**
 
@@ -550,10 +550,10 @@ Fakturoid i iDoklad umí pomocí AI vytěžit údaje z přijatých faktur a úč
 
 ### Odkazy na nástroje v tomto článku
 
-- Doklad.ai: https://doklad.ai/?utm_source=nastrojeosvc&utm_medium=review&utm_campaign=srovnani2026 (sledovací odkaz v rámci spolupráce)
 - FakturaGo: https://www.fakturago.cz (bez affiliate programu)
 - Vyfakturuj: https://www.vyfakturuj.cz/?utm=oblsz6r7 (affiliate)
 - iDoklad: https://www.idoklad.cz/?a_box=hgxwj3cc (affiliate)
 - Fakturoid: https://www.fakturoid.cz (bez affiliate programu)
+- Doklad.ai: https://doklad.ai (běžný odkaz bez provize)
 
 ---
